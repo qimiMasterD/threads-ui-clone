@@ -26,7 +26,7 @@ A full-featured Threads web application built with **React 19**, **Vite 8**, **T
 ### 1. Clone & enter the project directory
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/qimiMasterD/threads-ui-clone.git
 cd threads-ui-clone
 ```
 
